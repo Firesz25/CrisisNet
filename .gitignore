@@ -1,0 +1,16 @@
+# .NET and MonoGame build output (including Content/bin and Content/obj)
+[Bb]in/
+[Oo]bj/
+
+# Test and coverage output
+[Tt]est[Rr]esults/
+coverage.cobertura.xml
+
+# Local IDE settings
+.vs/
+*.user
+*.suo
+
+# OS metadata
+.DS_Store
+Thumbs.db
